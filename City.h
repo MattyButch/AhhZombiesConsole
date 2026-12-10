@@ -21,6 +21,8 @@ protected:
 public:
 	City();
 	virtual ~City();
+	//getter for generation counter
+	int getGeneration();
 
 	Organism *getOrganism( int x, int y );
 	void setOrganism( Organism *organism, int x, int y );

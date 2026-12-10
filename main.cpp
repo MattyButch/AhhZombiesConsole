@@ -1,10 +1,14 @@
 #include <iostream>
-#include "Human.h"
-#include "Zombie.h"
-#include "Organism.h"
-#include "City.h"
 #include <chrono>
 #include <thread>
+
+#include "City.h"
+#include "GameSpecs.h"
+
+//Needed for the keypress function to end simulation.
+#include <conio.h>
+
+using namespace std;
 
 int main()
 {
@@ -12,14 +16,12 @@ int main()
 
      city.populate();
 
-     int generation = 0;
-
      while(true)
      {
           system("cls");
 
           cout << "Generation: "
-               << generation
+               << city.getGeneration()
                << "\n\n";
 
           cout << city << endl;
@@ -34,41 +36,35 @@ int main()
 
           if(city.countType(HUMAN_CH) == 0)
           {
-               cout << "\nZOMBIES WIN!" << endl;
+               cout << "\nZombies have eaten humanity." << endl;
                break;
           }
 
           if(city.countType(ZOMBIE_CH) == 0)
           {
-               cout << "\nHUMANS WIN!" << endl;
+               cout << "\nThe zombie apocalypse is over. " << endl;
                break;
           }
 
-          int buildingCount = 0;
-
-          for(int y = 0; y < GRIDSIZE; y++)
+          if(_kbhit())
           {
-               for(int x = 0; x < GRIDSIZE; x++)
+               char key = _getch();
+
+               if(key == 'q' || key == 'Q')
                {
-                    if(city.isBuilding(x, y))
-                    {
-                         buildingCount++;
-                    }
+                    break;
                }
           }
-
-          cout << "Buildings: "
-               << buildingCount
-               << endl;
 
           city.step();
           city.reset();
 
-          generation++;
-
-          std::this_thread::sleep_for(
-              std::chrono::milliseconds(250));
+          this_thread::sleep_for(
+              chrono::milliseconds(2000));
      }
+     //Get number of generations
+     cout << "\nSimulation Ended\n";
+     cout << "Total Generations: " << city.getGeneration() << endl;
 
      return 0;
 }

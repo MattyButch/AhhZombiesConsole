@@ -1,0 +1,29 @@
+Memory
+https://www.learncpp.com/cpp-tutorial/introduction-to-smart-pointers-move-semantics/
+
+C++ Syntax
+https://www.learncpp.com/cpp-tutorial/an-introduction-to-stdvector/
+https://www.learncpp.com/cpp-tutorial/passing-stdvector/
+https://www.learncpp.com/cpp-tutorial/stdvector-and-stack-behavior/
+https://en.cppreference.com/w/cpp/container/vector
+https://www.learncpp.com/cpp-tutorial/order-of-construction-of-derived-classes/
+https://www.learncpp.com/cpp-tutorial/the-override-and-final-specifiers-and-covariant-return-types/
+https://www.learncpp.com/cpp-tutorial/pure-virtual-functions-abstract-base-classes-and-interface-classes/
+https://www.learncpp.com/cpp-tutorial/virtual-destructors-virtual-assignment-and-overriding-virtualization/
+
+Random Movement
+https://en.cppreference.com/w/cpp/numeric/
+
+Timer
+https://www.learncpp.com/cpp-tutorial/timing-your-code/
+https://en.cppreference.com/cpp/chrono/duration
+
+this_thread::sleep_for(...)
+https://en.cppreference.com/cpp/thread/sleep_for
+
+conio.h
+https://learn.microsoft.com/en-us/cpp/c-runtime-library/reference/kbhit?view=msvc-180
+https://learn.microsoft.com/en-us/cpp/c-runtime-library/reference/getch-getwch?view=msvc-180
+
+Vector
+https://www.learncpp.com/cpp-tutorial/introduction-to-stdvector-and-list-constructors/

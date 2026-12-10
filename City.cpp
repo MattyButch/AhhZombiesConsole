@@ -171,6 +171,7 @@ void City::step()
             }
         }
     }
+    generation++;
 }
 
 //Reset gives every organims permission to move again. It resets all humans moved to "false"
@@ -208,4 +209,11 @@ int City::countType(char orgType)
     }
 
     return count;
+}
+
+//Gen counter
+int City::getGeneration()
+{
+
+    return generation;
 }
