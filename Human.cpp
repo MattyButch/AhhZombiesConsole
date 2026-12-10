@@ -15,7 +15,8 @@ Human::Human(City* city)
     // cout << "HUMAN CREATED!\n";
 }
 
-
+//This simulates one human term (see City.cpp step())
+//Moves the humans to a random adjacent empty location, tracks survival time for recruiting, and recruits a human every HUMAN_BREED turn
 void Human::turn()
 {
     //GETTERS grab current position
@@ -80,6 +81,9 @@ void Human::turn()
     //Recruit counter goes up every turn a human survives
 
     recruitCounter++;
+
+    //logic for humans to recruit
+    //Note to self: change HUMAN_BREED to something more palitable
     if(recruitCounter >= HUMAN_BREED) {
         //new vector to store possible locations for recruitment
         vector<pair<int, int>> recruitSpaces;

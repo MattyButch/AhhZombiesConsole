@@ -52,6 +52,7 @@ void City::setBuilding(int x, int y, bool value)
     buildings[x][y] = value;
 }
 
+//Creates the initial starting board by placing buildings, humans and zombies in random unoccupied spots
 void City::populate()
 {
     for(int i = 0; i < BUILDING_COUNT; i++)
@@ -156,6 +157,8 @@ ostream& operator<<(ostream &output, City &city)
 }
 
 //STEP FUNCTION
+//Each step is one generation of simulatoin
+//Each critter gets one turn per generation
 void City::step()
 {
     for(int y = 0; y < GRIDSIZE; y++)
@@ -189,7 +192,7 @@ void City::reset()
     }
 }
 
-//Counting
+//Count type just counts how many humans and zombies there are
 int City::countType(char orgType)
 {
     int count = 0;

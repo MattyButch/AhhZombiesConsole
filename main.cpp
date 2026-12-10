@@ -60,7 +60,7 @@ int main()
           city.reset();
 
           this_thread::sleep_for(
-              chrono::milliseconds(2000));
+              chrono::milliseconds(500));
      }
      //Get number of generations
      cout << "\nSimulation Ended\n";

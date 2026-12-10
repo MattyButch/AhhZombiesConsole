@@ -11,6 +11,8 @@ class Organism;
 class City
 {
 protected:
+	// Main simulation grid.
+	// Each cell may contain a Human, Zombie, or nullptr.
 	Organism *grid[GRIDSIZE][GRIDSIZE];
 
 	//Buildings make more sense to not be a class
